@@ -1,0 +1,16 @@
+modules = ["nodejs-20"]
+run = "npm install && npm run dev"
+
+[nix]
+channel = "stable-24_11"
+
+# One-click "Deploy" on Replit uses these:
+[deployment]
+deploymentTarget = "autoscale"
+build = ["npm", "run", "build"]
+run = ["npm", "run", "start"]
+
+# The dev server listens on 3000; Replit forwards it to the web preview.
+[[ports]]
+localPort = 3000
+externalPort = 80

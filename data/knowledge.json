@@ -1,0 +1,17 @@
+[
+  {
+    "id": "k_hours",
+    "title": "Opening hours",
+    "content": "Bean & Leaf is open Monday to Friday from 7am to 6pm, and weekends from 8am to 4pm. We're closed on major holidays."
+  },
+  {
+    "id": "k_wifi",
+    "title": "Wi-Fi",
+    "content": "Free Wi-Fi is available for customers. The network is 'BeanLeaf-Guest' and the password is printed at the bottom of your receipt."
+  },
+  {
+    "id": "k_loyalty",
+    "title": "Loyalty program",
+    "content": "Buy 9 drinks and your 10th is free. Ask any barista to start a loyalty card — it's free to join and takes 10 seconds."
+  }
+]

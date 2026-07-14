@@ -1,0 +1,9 @@
+{
+  "columns": ["Name", "Category", "Detail", "Price"],
+  "rows": [
+    { "id": "i_drip", "Name": "House Drip", "Category": "Coffee", "Detail": "Rotating single-origin, brewed fresh", "Price": "$3.00" },
+    { "id": "i_latte", "Name": "Latte", "Category": "Coffee", "Detail": "Espresso with steamed milk", "Price": "$4.50" },
+    { "id": "i_chai", "Name": "Chai Latte", "Category": "Tea", "Detail": "Spiced black tea with steamed milk", "Price": "$4.75" },
+    { "id": "i_muffin", "Name": "Blueberry Muffin", "Category": "Bakery", "Detail": "Baked in-house every morning", "Price": "$3.25" }
+  ]
+}
